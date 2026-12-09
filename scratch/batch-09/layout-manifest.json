@@ -1,0 +1,83 @@
+{
+  "version": "0.3.1",
+  "batch": "batch-09",
+  "cards": [
+    "R001",
+    "E003"
+  ],
+  "status": "art_and_summary_review_pending",
+  "trim_mm": [
+    63,
+    88
+  ],
+  "bleed_mm": 3,
+  "safe_mm": 3,
+  "source": {
+    "file": "art/illustrations-atlas.png",
+    "pixels": [
+      1774,
+      887
+    ],
+    "sha256": "c9f8105391c7edc0fa6ea70bb2fef0d6d9ffba3a3f3ae2284f4fc257f328a75f",
+    "prompt": "art/prompt.txt",
+    "tool": "image_gen.imagegen"
+  },
+  "layouts": {
+    "R001": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "E004／E009／E011 完成抽牌",
+        "及必要棄牌後，銀行給你 3 點資金。"
+      ],
+      "source_box": [
+        0.0,
+        0.0,
+        887.0,
+        887.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "E003": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "自己的跑道前進 1 格。"
+      ],
+      "source_box": [
+        887.0,
+        0.0,
+        1774.0,
+        887.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    }
+  },
+  "checks": [
+    "Fronts and bleed PNG sizes correct",
+    "Exact 63 x 88 mm PDF pages",
+    "Complete source panel fitted without cropping or distortion",
+    "All PDF text including descenders within 3 mm safe area",
+    "Card name, secondary label, skill and limit do not overlap",
+    "Two-page A4 front/back trial print"
+  ],
+  "pending": [
+    "User review of new illustrations and summaries",
+    "Human playtest",
+    "Physical printer alignment"
+  ]
+}

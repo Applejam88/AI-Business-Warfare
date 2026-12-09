@@ -1,0 +1,96 @@
+{
+  "version": "0.3.1",
+  "files": [
+    [
+      "scratch/batch-09/art/illustrations-atlas.png",
+      "圖片原稿",
+      "兩張修訂插畫；左 GPT-4o，右 GPU 新世代。"
+    ],
+    [
+      "scratch/batch-09/R001-front.png",
+      "卡面 PNG",
+      "GPT-4o 改為完整站姿與暖色背景。"
+    ],
+    [
+      "scratch/batch-09/E003-front.png",
+      "卡面 PNG",
+      "GPU 新世代保留操作機櫃姿勢，背景改為暖色日光。"
+    ],
+    [
+      "scratch/batch-09/R001-front-bleed.png、E003-front-bleed.png",
+      "出血 PNG",
+      "同步修訂卡面，四邊預留 3 mm 出血。"
+    ],
+    [
+      "data/cards.json",
+      "卡片來源",
+      "只更新 R001、E003 的 art 插畫構想；效果、條件與數值不變。"
+    ],
+    [
+      "data/production.json",
+      "圖片來源對應",
+      "將 R001、E003 的 front_path 指向 batch-09 新卡面。"
+    ],
+    [
+      "AGENTS.md",
+      "繪圖規範",
+      "補上暖色背景、角色景別、保留辨識特徵的規範。"
+    ],
+    [
+      "notes/05-visual-and-print.md",
+      "美術規格",
+      "同步色調與人物構圖標準。"
+    ],
+    [
+      "data/project.json、notes/checks.json",
+      "版本與審閱",
+      "更新 0.3.1；此兩張新圖仍待審，不更動其他卡片的審閱意見。"
+    ],
+    [
+      "scripts/build-batch.py",
+      "排版程式",
+      "兩張卡的總覽採短版版面；修正批次試印檔名說明。"
+    ],
+    [
+      "scripts/build-deck-print.py",
+      "試印程式",
+      "版本資訊改讀專案設定；依目前圖片對應重建試印。"
+    ],
+    [
+      "html/index.html",
+      "離線審閱頁",
+      "重新嵌入修正版卡面。"
+    ],
+    [
+      "scratch/complete-deck/deck-print-a4.pdf",
+      "80 張牌試印",
+      "18 頁正背交錯，包含修正版 R001／E003。"
+    ],
+    [
+      "scratch/complete-deck/unique-designs-a4.pdf",
+      "32 種卡面核對",
+      "4 頁核對稿，包含修正版。"
+    ],
+    [
+      "README.md、notes/06-review.md、notes/CHANGELOG.md",
+      "紀錄",
+      "記錄版本、修改原因及實際圖片位置。"
+    ]
+  ],
+  "images": [
+    {
+      "card": "E003",
+      "previous": "scratch/sample-layout-v3/E003-front.png",
+      "current": "scratch/batch-09/E003-front.png",
+      "old_sha256": "0b76dee644e85a8f0211c5c154fa8399b2a26aec48d7467a62a9334233af0104",
+      "new_sha256": "286c82d5826629a00a6016d13d655f68ce3922e7cad549e1fa9d457f61fe4471"
+    },
+    {
+      "card": "R001",
+      "previous": "scratch/sample-layout-v3/R001-front.png",
+      "current": "scratch/batch-09/R001-front.png",
+      "old_sha256": "8d2c3b6e4a95ad5a1430be18cbc2e1e11062e78ba8d585474fb05e0b11af83a4",
+      "new_sha256": "d195037a5014b8757149ef2e32ad4d8754c07c89304f7409f629aef93032f8a1"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "version": "0.3.1",
+  "cards": [
+    "R001",
+    "E003"
+  ],
+  "revision_reason": "GPT-4o 人物景別及兩張舊樣卡的背景色調與全套不一致",
+  "source_tool": "image_gen.imagegen",
+  "edit_references": [
+    {
+      "path": "scratch/sample-layout-v3/art/approved-sheet.png",
+      "sha256": "ec2db2aff186f29c87e9122379377c04cf844bd018ddda79d3a470113845ee15"
+    },
+    {
+      "path": "scratch/batch-01/art/roles-atlas.png",
+      "sha256": "940712617d374cabefee7e84efceb11521752eb8eda4e414f65a0c221e362751"
+    }
+  ],
+  "output_pixels": [
+    1774,
+    887
+  ],
+  "sha256": "c9f8105391c7edc0fa6ea70bb2fef0d6d9ffba3a3f3ae2284f4fc257f328a75f",
+  "layout": "two equal square panels; full-panel contain",
+  "status": "review_pending"
+}
