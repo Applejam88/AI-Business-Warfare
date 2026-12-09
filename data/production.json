@@ -1,0 +1,543 @@
+{
+  "version": "0.4.0",
+  "date": "2026-12-08",
+  "existing_samples": [],
+  "batches": [
+    {
+      "id": "batch-01",
+      "cards": [
+        "R002",
+        "R003",
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "batch-02",
+      "cards": [
+        "R004",
+        "R005",
+        "R008",
+        "E001"
+      ]
+    },
+    {
+      "id": "batch-03",
+      "cards": [
+        "E002",
+        "E004",
+        "E005",
+        "E008"
+      ]
+    },
+    {
+      "id": "batch-04",
+      "cards": [
+        "E006",
+        "E007",
+        "E009",
+        "E010"
+      ]
+    },
+    {
+      "id": "batch-05",
+      "cards": [
+        "E011",
+        "E012",
+        "A001",
+        "A002"
+      ]
+    },
+    {
+      "id": "batch-06",
+      "cards": [
+        "A003",
+        "A004",
+        "A005",
+        "A006"
+      ]
+    },
+    {
+      "id": "batch-07",
+      "cards": [
+        "A007",
+        "A008",
+        "D001",
+        "D002"
+      ]
+    },
+    {
+      "id": "batch-08",
+      "cards": [
+        "D003",
+        "D004"
+      ]
+    },
+    {
+      "id": "batch-09",
+      "cards": [
+        "R001",
+        "E003"
+      ],
+      "purpose": "原樣卡構圖與背景色調修訂"
+    }
+  ],
+  "items": [
+    {
+      "id": "E001",
+      "batch": 2,
+      "art_status": "review_pending",
+      "summary": "銀行給你 15 點資金（投資收入）。",
+      "timing": "自己的出牌行動",
+      "target": "自己",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "深色金屬機器人與投資方在無標誌的玻璃會議室交換發光資金核心。",
+      "copies": 3,
+      "front_path": "scratch/batch-02/E001-front.png"
+    },
+    {
+      "id": "E002",
+      "batch": 3,
+      "art_status": "review_pending",
+      "summary": "銀行給你 10 點資金（投資收入）。",
+      "timing": "自己的出牌行動",
+      "target": "自己",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "機器人工程主管接收一枚無文字的算力資源憑證，身後是小型機房。",
+      "copies": 3,
+      "front_path": "scratch/batch-03/E002-front.png"
+    },
+    {
+      "id": "E003",
+      "batch": 9,
+      "art_status": "review_pending",
+      "summary": "自己的跑道前進 1 格。",
+      "timing": "自己的出牌行動",
+      "target": "自己",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "保留原創纖細機器人操作無標誌新型運算機櫃的姿勢與完整身體；機房使用暖琥珀／奶油色日光、玻璃建築與暖色反射，與同套事件卡一致；青綠色只作設備及光帶點綴，避免全景偏冷。",
+      "copies": 3,
+      "front_path": "scratch/batch-09/E003-front.png",
+      "previous_front_path": "scratch/sample-layout-v3/E003-front.png"
+    },
+    {
+      "id": "E004",
+      "batch": 3,
+      "art_status": "review_pending",
+      "summary": "抽 2 張牌；本次可繼續使用新牌。",
+      "timing": "自己的出牌行動",
+      "target": "自己",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "多個原創機器人圍繞開放的光學資料庫，模組向外連接，不含任何官方圖案。",
+      "copies": 3,
+      "front_path": "scratch/batch-03/E004-front.png"
+    },
+    {
+      "id": "E005",
+      "batch": 3,
+      "art_status": "review_pending",
+      "summary": "所有在場玩家（含自己與隊友）\n同時損失 5 點資金。",
+      "timing": "自己的出牌行動",
+      "target": "所有仍在場玩家，包含自己與隊友",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "機器人管理團隊面對抽象規範光牆與檢核框架，無法律原文或機構標誌。",
+      "copies": 3,
+      "front_path": "scratch/batch-03/E005-front.png"
+    },
+    {
+      "id": "E006",
+      "batch": 4,
+      "art_status": "review_pending",
+      "summary": "先出牌協商；雙方同意後，\n交換其餘全部手牌。\n無論成敗，此牌均棄置。",
+      "timing": "自己的出牌行動",
+      "target": "另一名仍在場的玩家，可同陣營；交換須雙方同意",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "兩名不同輪廓的機器人在中立會議桌上交換密封資料匣。",
+      "copies": 3,
+      "front_path": "scratch/batch-04/E006-front.png"
+    },
+    {
+      "id": "E007",
+      "batch": 4,
+      "art_status": "review_pending",
+      "summary": "出牌協商，以 1～20 資金交易 1 張牌。\n雙方同意才成交，付款後至少留 1。\n無論成敗，此牌均棄置。",
+      "timing": "自己的出牌行動",
+      "target": "另一名仍在場的玩家，可同陣營；交易須雙方同意",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "原創機器人在全息交易台上以資金晶片換取一枚技術資料匣。",
+      "copies": 3,
+      "front_path": "scratch/batch-04/E007-front.png"
+    },
+    {
+      "id": "E008",
+      "batch": 3,
+      "art_status": "review_pending",
+      "summary": "付 10 資金，自己的跑道前進 1 格。\n付款後至少保留 1 點資金。",
+      "timing": "自己的出牌行動",
+      "target": "自己",
+      "cost": 10,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "機器人工程師在研發艙內組裝發光的新型核心，前方浮現一段新軌道。",
+      "copies": 3,
+      "front_path": "scratch/batch-03/E008-front.png"
+    },
+    {
+      "id": "E009",
+      "batch": 4,
+      "art_status": "review_pending",
+      "summary": "付 5 資金，抽 3 張牌。\n付款後至少保留 1 點資金。",
+      "timing": "自己的出牌行動",
+      "target": "自己",
+      "cost": 5,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "機器人創辦人在小型投資簡報舞台展示三枚抽象計畫模組，無可讀文字。",
+      "copies": 3,
+      "front_path": "scratch/batch-04/E009-front.png"
+    },
+    {
+      "id": "E010",
+      "batch": 4,
+      "art_status": "review_pending",
+      "summary": "所有在場玩家手牌混洗後均分，\n由出牌者起順時針逐張發回。\n此牌不加入混洗。",
+      "timing": "自己的出牌行動",
+      "target": "所有仍在場玩家",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "金融資料風暴在環形交易桌上空旋轉，無標誌機器人的資料匣重新分配。",
+      "copies": 3,
+      "front_path": "scratch/batch-04/E010-front.png"
+    },
+    {
+      "id": "E011",
+      "batch": 5,
+      "art_status": "review_pending",
+      "summary": "抽 2 張，再棄 1 張手牌。\n棄牌不給錢。",
+      "timing": "自己的出牌行動",
+      "target": "自己",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "機器人營運主管調整模組化組織結構，兩個資料核心進入，一個退出。",
+      "copies": 3,
+      "front_path": "scratch/batch-05/E011-front.png"
+    },
+    {
+      "id": "E012",
+      "batch": 5,
+      "art_status": "review_pending",
+      "summary": "自己的併購價 +20，最高 190。\n已達 190 時不能使用。",
+      "timing": "自己的出牌行動",
+      "target": "自己",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "機器人董事會在資料金庫周圍建立原創的幾何防護層。",
+      "copies": 3,
+      "front_path": "scratch/batch-05/E012-front.png"
+    },
+    {
+      "id": "A001",
+      "batch": 5,
+      "art_status": "review_pending",
+      "summary": "指定一名在場敵手，\n使其損失 10 點資金。",
+      "timing": "自己的出牌行動",
+      "target": "一名仍在場的敵對陣營玩家",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "兩台原創機器人在抽象排行光柱間交錯，一條營收光線降低，不含實際品牌。",
+      "copies": 3,
+      "front_path": "scratch/batch-05/A001-front.png"
+    },
+    {
+      "id": "A002",
+      "batch": 5,
+      "art_status": "review_pending",
+      "summary": "指定一名在場敵手，\n使其損失 20 點資金。",
+      "timing": "自己的出牌行動",
+      "target": "一名仍在場的敵對陣營玩家",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "匿名機器人發言台被紅色抽象訊號包圍，沒有真實人物或新聞文字。",
+      "copies": 3,
+      "front_path": "scratch/batch-05/A002-front.png"
+    },
+    {
+      "id": "A003",
+      "batch": 6,
+      "art_status": "review_pending",
+      "summary": "指定一名在場敵手，\n使其損失 15 點資金。",
+      "timing": "自己的出牌行動",
+      "target": "一名仍在場的敵對陣營玩家",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "抽象紅色資料脈衝撞擊無標誌機房的防護層，機器人值守。",
+      "copies": 3,
+      "front_path": "scratch/batch-06/A003-front.png"
+    },
+    {
+      "id": "A004",
+      "batch": 6,
+      "art_status": "review_pending",
+      "summary": "在場敵手損失 10 點資金，\n再自行棄 1 張手牌。\n無手牌則只結算資金損失。",
+      "timing": "自己的出牌行動",
+      "target": "一名仍在場的敵對陣營玩家",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "兩個匿名機器人團隊在資料契約光牆前交涉，一枚資料模組暫停流通。",
+      "copies": 3,
+      "front_path": "scratch/batch-06/A004-front.png"
+    },
+    {
+      "id": "A005",
+      "batch": 6,
+      "art_status": "review_pending",
+      "summary": "從一名有手牌的在場敵手，\n隨機取得 1 張手牌。",
+      "timing": "自己的出牌行動",
+      "target": "一名有手牌且仍在場的敵對陣營玩家",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "一名原創機器人工程師攜帶資料匣跨越兩座無標誌企業大樓之間的橋。",
+      "copies": 3,
+      "front_path": "scratch/batch-06/A005-front.png"
+    },
+    {
+      "id": "A006",
+      "batch": 6,
+      "art_status": "review_pending",
+      "summary": "指定無暫停標記的在場敵手；\n其下個自己回合暫停主要行動\n與主動技能，暫停不疊加。",
+      "timing": "自己的出牌行動",
+      "target": "一名尚無暫停標記、仍在場的敵對陣營玩家",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "機器人控制台熄暗，一個抽象暫停形狀浮在封閉機房之外。",
+      "copies": 3,
+      "front_path": "scratch/batch-06/A006-front.png"
+    },
+    {
+      "id": "A007",
+      "batch": 7,
+      "art_status": "review_pending",
+      "summary": "指定併購價高於 110 的在場敵手；\n其併購價 -20，最低 110。\n本回合不能接著併購。",
+      "timing": "自己的出牌行動",
+      "target": "一名併購價高於 110、仍在場的敵對陣營玩家",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "匿名機器人分析師調整抽象估值光柱，企業模型的護城河縮小。",
+      "copies": 3,
+      "front_path": "scratch/batch-07/A007-front.png"
+    },
+    {
+      "id": "A008",
+      "batch": 7,
+      "art_status": "review_pending",
+      "summary": "指定跑道大於 0 的在場敵手，\n使其後退 1 格（最低 0）。",
+      "timing": "自己的出牌行動",
+      "target": "一名跑道大於第 0 格、仍在場的敵對陣營玩家",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "機器人企業的運算管線出現擁塞，競賽軌道上的一段光線回退。",
+      "copies": 3,
+      "front_path": "scratch/batch-07/A008-front.png"
+    },
+    {
+      "id": "D001",
+      "batch": 7,
+      "art_status": "review_pending",
+      "summary": "自己因卡片損失資金前，\n取消該牌對自己的一筆資金損失。\n不取消其他效果或支付成本。",
+      "timing": "自己即將因一張卡片損失資金時，結算前",
+      "target": "自己",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "原創機器人將資金晶片存入透明的幾何保險艙。",
+      "copies": 3,
+      "front_path": "scratch/batch-07/D001-front.png"
+    },
+    {
+      "id": "D002",
+      "batch": 7,
+      "art_status": "review_pending",
+      "summary": "自己受攻擊結算前，\n取消該攻擊卡對自己的全部效果。\n不擋事件、技能或併購。",
+      "timing": "自己成為一張攻擊卡目標時，結算前",
+      "target": "自己",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "一名原創機器人站在完整的多層金屬光盾後，沒有品牌形狀。",
+      "copies": 3,
+      "front_path": "scratch/batch-07/D002-front.png"
+    },
+    {
+      "id": "D003",
+      "batch": 8,
+      "art_status": "review_pending",
+      "summary": "自己被宣告併購、尚未扣款時，\n阻止併購；對方主要行動用掉。\n僅能自保，不擋估值施壓。",
+      "timing": "自己被宣告併購且尚未扣款時",
+      "target": "自己",
+      "cost": 0,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "機器人董事會將一份無文字的收購資料匣封鎖在紅色幾何屏障外。",
+      "copies": 3,
+      "front_path": "scratch/batch-08/D003-front.png"
+    },
+    {
+      "id": "D004",
+      "batch": 8,
+      "art_status": "review_pending",
+      "summary": "自己或在場隊友受攻擊結算前，\n付銀行 5 資金，取消該攻擊全部效果。\n付款後至少留 1；只擋攻擊卡。",
+      "timing": "自己或一名仍在場隊友成為攻擊卡目標時，結算前",
+      "target": "自己或一名仍在場的同陣營玩家",
+      "cost": 5,
+      "limit": "",
+      "on_card": true,
+      "art_brief": "兩台原創機器人以並肩光盾保護其中一台，機體造型有別但同色識別。",
+      "copies": 3,
+      "front_path": "scratch/batch-08/D004-front.png"
+    },
+    {
+      "id": "R001",
+      "batch": 9,
+      "art_status": "review_pending",
+      "summary": "E004／E009／E011 完成抽牌\n及必要棄牌後，銀行給你 3 點資金。",
+      "timing": "自己的事件卡完成抽牌後，每個自己的回合至多一次",
+      "target": "自己",
+      "cost": 0,
+      "limit": "每個自己的回合限一次。",
+      "on_card": true,
+      "art_brief": "保留原 GPT-4o 機器人的圓潤石墨金屬頭型、三個青綠感測模組與胸甲識別；以完整站姿顯示頭部、雙手、軀幹、雙腿及腳部，置於暖琥珀／奶油色日光的玻璃企業中庭，細緻柔和數位手繪，避免胸像近景及整體冷青背景。",
+      "copies": 1,
+      "front_path": "scratch/batch-09/R001-front.png",
+      "previous_front_path": "scratch/sample-layout-v3/R001-front.png"
+    },
+    {
+      "id": "R002",
+      "batch": 1,
+      "art_status": "review_pending",
+      "summary": "E001／E002 打出後仍有至少 9 張牌，\n該筆基礎投資收入變為 2 倍。",
+      "timing": "自己的投資事件即將給付時，每個自己的回合至多一次",
+      "target": "自己",
+      "cost": 0,
+      "limit": "每個自己的回合限一次。",
+      "on_card": true,
+      "art_brief": "深色金屬規劃型機器人，青綠光帶，長條模組化資料背脊，無任何官方符號。",
+      "copies": 1,
+      "front_path": "scratch/batch-01/R002-front.png"
+    },
+    {
+      "id": "R003",
+      "batch": 1,
+      "art_status": "review_pending",
+      "summary": "付 8 資金，看牌庫頂 3 張，\n選 1 張入手，其餘自排放牌庫底。",
+      "timing": "自己的主要行動前或後，每個自己的回合至多一次",
+      "target": "自己",
+      "cost": 8,
+      "limit": "每個自己的回合限一次。",
+      "on_card": true,
+      "art_brief": "深色金屬分析型機器人，陶土珊瑚單色光帶，三層原創懸浮規劃模組。",
+      "copies": 1,
+      "front_path": "scratch/batch-01/R003-front.png"
+    },
+    {
+      "id": "R004",
+      "batch": 2,
+      "art_status": "review_pending",
+      "summary": "防禦後首次仍須承受的卡片\n資金損失減 5，最低降至 0。",
+      "timing": "從自己回合開始到下次自己回合開始之間，至多一次",
+      "target": "自己",
+      "cost": 0,
+      "limit": "兩次自己回合間一次",
+      "on_card": true,
+      "art_brief": "深色金屬守備型機器人，陶土珊瑚光帶，原創層疊肩甲與穩定器。",
+      "copies": 1,
+      "front_path": "scratch/batch-02/R004-front.png"
+    },
+    {
+      "id": "R005",
+      "batch": 2,
+      "art_status": "review_pending",
+      "summary": "付 5 資金，公開頂牌；攻擊卡入手，\n非攻擊卡放牌庫底，再抽 1 張。",
+      "timing": "自己的主要行動前或後，每個自己的回合至多一次",
+      "target": "自己",
+      "cost": 5,
+      "limit": "每個自己的回合限一次。",
+      "on_card": true,
+      "art_brief": "深色金屬探勘型機器人，霧紫單色光帶，非 X 形的圓形光學探測器。",
+      "copies": 1,
+      "front_path": "scratch/batch-02/R005-front.png"
+    },
+    {
+      "id": "R006",
+      "batch": 1,
+      "art_status": "review_pending",
+      "summary": "付 8 資金，抽 2 張牌，\n再將 1 張手牌放到牌庫底。",
+      "timing": "自己的主要行動前或後，每個自己的回合至多一次",
+      "target": "自己",
+      "cost": 8,
+      "limit": "每個自己的回合限一次。",
+      "on_card": true,
+      "art_brief": "深色金屬工具型機器人，霧紫光帶，兩個原創機械工具臂，無 X 字或斜線商標。",
+      "copies": 1,
+      "front_path": "scratch/batch-01/R006-front.png"
+    },
+    {
+      "id": "R007",
+      "batch": 1,
+      "art_status": "review_pending",
+      "summary": "免費前進主要行動後，\n手牌至少 8 張：銀行給你 3 點資金。",
+      "timing": "自己完成免費前進主要行動時，每個自己的回合至多一次",
+      "target": "自己",
+      "cost": 0,
+      "limit": "每個自己的回合限一次。",
+      "on_card": true,
+      "art_brief": "深色金屬策略型機器人，香檳金單色光帶，原創圓弧資料環；不用 Google 四色或星芒圖標。",
+      "copies": 1,
+      "front_path": "scratch/batch-01/R007-front.png"
+    },
+    {
+      "id": "R008",
+      "batch": 2,
+      "art_status": "review_pending",
+      "summary": "付 4 資金，抽 1 張牌。",
+      "timing": "自己的主要行動前或後，每個自己的回合至多一次",
+      "target": "自己",
+      "cost": 4,
+      "limit": "每個自己的回合限一次。",
+      "on_card": true,
+      "art_brief": "深色金屬輕量型機器人，香檳金單色光帶，原創細長機體與小型穩定翼，不用官方星芒。",
+      "copies": 1,
+      "front_path": "scratch/batch-02/R008-front.png"
+    }
+  ],
+  "remaining_art": 0,
+  "rendered_designs": 32,
+  "historical_samples": [
+    "R001",
+    "E003"
+  ]
+}

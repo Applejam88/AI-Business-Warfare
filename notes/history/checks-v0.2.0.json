@@ -1,0 +1,149 @@
+{
+  "project": "ai-faction-card-agent",
+  "version": "0.2.0",
+  "updated_at": "2026-12-08",
+  "sections": {
+    "rules": {
+      "status": "pending",
+      "comment": ""
+    },
+    "compensation": {
+      "status": "pending",
+      "comment": ""
+    },
+    "roles": {
+      "status": "pending",
+      "comment": ""
+    }
+  },
+  "items": {
+    "E001": {
+      "status": "pending",
+      "comment": ""
+    },
+    "E002": {
+      "status": "pending",
+      "comment": ""
+    },
+    "E003": {
+      "status": "pending",
+      "comment": ""
+    },
+    "E004": {
+      "status": "pending",
+      "comment": ""
+    },
+    "E005": {
+      "status": "pending",
+      "comment": ""
+    },
+    "E006": {
+      "status": "pending",
+      "comment": ""
+    },
+    "E007": {
+      "status": "pending",
+      "comment": ""
+    },
+    "E008": {
+      "status": "pending",
+      "comment": ""
+    },
+    "E009": {
+      "status": "pending",
+      "comment": ""
+    },
+    "E010": {
+      "status": "pending",
+      "comment": ""
+    },
+    "E011": {
+      "status": "pending",
+      "comment": ""
+    },
+    "E012": {
+      "status": "pending",
+      "comment": ""
+    },
+    "A001": {
+      "status": "pending",
+      "comment": ""
+    },
+    "A002": {
+      "status": "pending",
+      "comment": ""
+    },
+    "A003": {
+      "status": "pending",
+      "comment": ""
+    },
+    "A004": {
+      "status": "pending",
+      "comment": ""
+    },
+    "A005": {
+      "status": "pending",
+      "comment": ""
+    },
+    "A006": {
+      "status": "pending",
+      "comment": ""
+    },
+    "A007": {
+      "status": "pending",
+      "comment": ""
+    },
+    "A008": {
+      "status": "pending",
+      "comment": ""
+    },
+    "D001": {
+      "status": "pending",
+      "comment": ""
+    },
+    "D002": {
+      "status": "pending",
+      "comment": ""
+    },
+    "D003": {
+      "status": "pending",
+      "comment": ""
+    },
+    "D004": {
+      "status": "pending",
+      "comment": ""
+    },
+    "R001": {
+      "status": "pending",
+      "comment": ""
+    },
+    "R002": {
+      "status": "pending",
+      "comment": ""
+    },
+    "R003": {
+      "status": "pending",
+      "comment": ""
+    },
+    "R004": {
+      "status": "pending",
+      "comment": ""
+    },
+    "R005": {
+      "status": "pending",
+      "comment": ""
+    },
+    "R006": {
+      "status": "pending",
+      "comment": ""
+    },
+    "R007": {
+      "status": "pending",
+      "comment": ""
+    },
+    "R008": {
+      "status": "pending",
+      "comment": ""
+    }
+  }
+}

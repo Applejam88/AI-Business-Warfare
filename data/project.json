@@ -1,0 +1,180 @@
+{
+  "name": "AI 商戰卡片工作室",
+  "slug": "ai-faction-card-agent",
+  "version": "0.4.0",
+  "date": "2026-12-08",
+  "stage": "rules_audit_and_playtest_preparation",
+  "stage_label": "規則核對與試玩工具完成・待真人試玩",
+  "players": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "factions": [
+    "OpenAI",
+    "Anthropic",
+    "xAI",
+    "Google"
+  ],
+  "palette": {
+    "OpenAI": "#65d9c0",
+    "Anthropic": "#e7a28b",
+    "xAI": "#b3a2f8",
+    "Google": "#e2c270"
+  },
+  "starting_cash": 100,
+  "solo_bonus": 20,
+  "solo_bonus_players": [
+    5,
+    6,
+    7
+  ],
+  "starting_hand": 5,
+  "hand_limit": 10,
+  "starting_position": 0,
+  "finish_position": 10,
+  "minutes": 15,
+  "acquisition_base": 150,
+  "acquisition_min": 110,
+  "acquisition_max": 190,
+  "sale_values": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "trim_mm": [
+    63,
+    88
+  ],
+  "bleed_mm": 3,
+  "safe_margin_mm": 3,
+  "dpi": 300,
+  "trim_px": [
+    744,
+    1039
+  ],
+  "bleed_px": [
+    815,
+    1110
+  ],
+  "commercial_rights": "unresolved",
+  "art_status": "sample_style_approved",
+  "review_version": "0.4.0",
+  "sample_layout_version": "v3",
+  "sample_layout_approval": {
+    "date": "2026-12-08",
+    "layout": "v3",
+    "cards": [
+      "R001",
+      "E003"
+    ],
+    "card_name_size": "approved",
+    "sale_position": "approved",
+    "art_crop": "superseded_by_requested_style_revision",
+    "basis": "使用者於本次對話確認卡名大小、售價位置與圖片裁切目前已無問題。",
+    "other_cards": "not covered",
+    "previous_art_crop": "approved_v3"
+  },
+  "confirmed_rule_changes": {
+    "source": "釐清AI Agent需求對話中使用者於 2026-12-07 的明確確認",
+    "items": [
+      "暫停仍刷新紀錄，但刷新不解除暫停",
+      "本回合或整局遊戲結束後不得使用主動技能",
+      "採用使用者售牌原文",
+      "新增合法牌與處理區說明",
+      "不允許「任意棄牌」清空手牌",
+      "合作／交易先出牌再協商，無論成敗均棄置該牌",
+      "只有尚未取得同意的合作／交易牌仍可選出牌行動",
+      "允許多層連鎖轉隊，破產者固定破產當下陣營",
+      "刪除協商時間建議",
+      "玩家不能私自以金錢或回合外交易解除暫停",
+      "勝利成立後不能再出牌使玩家後退",
+      "完全無牌可用時，付費抽牌／看牌不能宣告也不付款；有牌但不足時取得現有張數",
+      "時間到時，合作／交易可繼續協商至雙方決定，完成當張結算後才結束",
+      "免費 E004／E011 也至少須有 1 張可抽的牌才能宣告；完全無牌不能宣告"
+    ]
+  },
+  "active_batches": [
+    "batch-01",
+    "batch-02",
+    "batch-03",
+    "batch-04",
+    "batch-05",
+    "batch-06",
+    "batch-07",
+    "batch-08",
+    "batch-09"
+  ],
+  "production_authorization": {
+    "date": "2026-12-08",
+    "basis": "使用者要求開始執行下一步：整理其餘卡片簡短效果與製作清單，並沿用已確認樣卡版型分批製作。",
+    "approval_scope": "授權製作；不等同新插畫或新文字已核准。"
+  },
+  "rendered_designs": 32,
+  "remaining_art": 0,
+  "complete_deck_dir": "complete-deck",
+  "full_production_authorization": {
+    "date": "2026-12-08",
+    "basis": "使用者明確要求繼續完成其餘 26 種插畫。",
+    "scope": "製作、排版、整合及檢查；不自動核准新增插畫或平衡結果。"
+  },
+  "art_revisions": [
+    {
+      "version": "0.3.1",
+      "cards": [
+        "R001",
+        "E003"
+      ],
+      "batch": "batch-09",
+      "status": "review_pending",
+      "basis": "使用者要求修正 GPT-4o 景別及兩張舊卡背景色調，與其他卡片一致。"
+    }
+  ],
+  "text_revisions": [
+    {
+      "version": "0.3.2",
+      "cards": [
+        "A001",
+        "A002",
+        "A003",
+        "A004",
+        "A005",
+        "A006",
+        "A007",
+        "A008",
+        "D001",
+        "D002",
+        "D003",
+        "D004"
+      ],
+      "status": "review_pending",
+      "basis": "使用者要求攻擊與防禦卡也在卡面顯示效果。"
+    }
+  ],
+  "summary_layout_approvals": [
+    {
+      "date": "2026-12-08",
+      "version": "0.3.2",
+      "cards": [
+        "A001",
+        "A002",
+        "A003",
+        "A004",
+        "A005",
+        "A006",
+        "A007",
+        "A008",
+        "D001",
+        "D002",
+        "D003",
+        "D004"
+      ],
+      "scope": "本次新增的卡面效果摘要及排版",
+      "basis": "使用者明確表示 8 種攻擊卡與 4 種防禦卡的變更目前已無問題。",
+      "excludes": "不推定所有數值、平衡及其他插畫已核准。"
+    }
+  ]
+}
