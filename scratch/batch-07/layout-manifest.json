@@ -1,0 +1,133 @@
+{
+  "version": "0.3.2",
+  "batch": "batch-07",
+  "cards": [
+    "A007",
+    "A008",
+    "D001",
+    "D002"
+  ],
+  "status": "art_and_summary_review_pending",
+  "trim_mm": [
+    63,
+    88
+  ],
+  "bleed_mm": 3,
+  "safe_mm": 3,
+  "source": {
+    "file": "art/illustrations-atlas.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "sha256": "1cb615bcd432c8a50f5cadcecb6270be7c6d329ff7e46ede2ff63828b7553751",
+    "prompt": "art/prompt.txt",
+    "tool": "image_gen.imagegen"
+  },
+  "layouts": {
+    "A007": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "指定併購價高於 110 的在場敵手；",
+        "其併購價 -20，最低 110。",
+        "本回合不能接著併購。"
+      ],
+      "source_box": [
+        0.0,
+        0.0,
+        627.0,
+        627.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        3.900000000000001,
+        10.2,
+        55.199999999999996,
+        55.199999999999996
+      ]
+    },
+    "A008": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "指定跑道大於 0 的在場敵手，",
+        "使其後退 1 格（最低 0）。"
+      ],
+      "source_box": [
+        627.0,
+        0.0,
+        1254.0,
+        627.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "D001": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "自己因卡片損失資金前，",
+        "取消該牌對自己的一筆資金損失。",
+        "不取消其他效果或支付成本。"
+      ],
+      "source_box": [
+        0.0,
+        627.0,
+        627.0,
+        1254.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        3.900000000000001,
+        10.2,
+        55.199999999999996,
+        55.199999999999996
+      ]
+    },
+    "D002": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "自己受攻擊結算前，",
+        "取消該攻擊卡對自己的全部效果。",
+        "不擋事件、技能或併購。"
+      ],
+      "source_box": [
+        627.0,
+        627.0,
+        1254.0,
+        1254.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        3.900000000000001,
+        10.2,
+        55.199999999999996,
+        55.199999999999996
+      ]
+    }
+  },
+  "checks": [
+    "Fronts and bleed PNG sizes correct",
+    "Exact 63 x 88 mm PDF pages",
+    "Complete source panel fitted without cropping or distortion",
+    "All PDF text including descenders within 3 mm safe area",
+    "Card name, secondary label, skill and limit do not overlap",
+    "Two-page A4 front/back trial print"
+  ],
+  "pending": [
+    "User review of new illustrations and summaries",
+    "Human playtest",
+    "Physical printer alignment"
+  ]
+}
