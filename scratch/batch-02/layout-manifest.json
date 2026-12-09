@@ -1,0 +1,128 @@
+{
+  "version": "0.2.0",
+  "batch": "batch-02",
+  "cards": [
+    "R004",
+    "R005",
+    "R008",
+    "E001"
+  ],
+  "status": "art_and_summary_review_pending",
+  "trim_mm": [
+    63,
+    88
+  ],
+  "bleed_mm": 3,
+  "safe_mm": 3,
+  "source": {
+    "file": "art/illustrations-atlas.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "sha256": "daed29d279aa86e33785ba230c463008ac30603bc346e1a62adfd02ab4625273",
+    "prompt": "art/prompt.txt",
+    "tool": "image_gen.imagegen"
+  },
+  "layouts": {
+    "R004": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "防禦後首次仍須承受的卡片",
+        "資金損失減 5，最低降至 0。"
+      ],
+      "source_box": [
+        0.0,
+        0.0,
+        627.0,
+        627.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "R005": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "付 5 資金，公開頂牌；攻擊卡入手，",
+        "非攻擊卡放牌庫底，再抽 1 張。"
+      ],
+      "source_box": [
+        627.0,
+        0.0,
+        1254.0,
+        627.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "R008": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "付 4 資金，抽 1 張牌。"
+      ],
+      "source_box": [
+        0.0,
+        627.0,
+        627.0,
+        1254.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "E001": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "銀行給你 15 點資金（投資收入）。"
+      ],
+      "source_box": [
+        627.0,
+        627.0,
+        1254.0,
+        1254.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    }
+  },
+  "checks": [
+    "Fronts and bleed PNG sizes correct",
+    "Exact 63 x 88 mm PDF pages",
+    "Complete source panel fitted without cropping or distortion",
+    "All PDF text including descenders within 3 mm safe area",
+    "Card name, secondary label, skill and limit do not overlap",
+    "Two-page A4 front/back trial print"
+  ],
+  "pending": [
+    "User review of new illustrations and summaries",
+    "Human playtest",
+    "Physical printer alignment"
+  ]
+}
