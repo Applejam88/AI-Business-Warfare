@@ -1,0 +1,96 @@
+{
+  "name": "AI 商戰卡片工作室",
+  "slug": "ai-faction-card-agent",
+  "version": "0.1.2",
+  "date": "2026-12-08",
+  "stage": "rules_sync_review",
+  "stage_label": "樣卡資訊已確認・規則與說明已同步",
+  "players": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "factions": [
+    "OpenAI",
+    "Anthropic",
+    "xAI",
+    "Google"
+  ],
+  "palette": {
+    "OpenAI": "#65d9c0",
+    "Anthropic": "#e7a28b",
+    "xAI": "#b3a2f8",
+    "Google": "#e2c270"
+  },
+  "starting_cash": 100,
+  "solo_bonus": 20,
+  "solo_bonus_players": [
+    5,
+    6,
+    7
+  ],
+  "starting_hand": 5,
+  "hand_limit": 10,
+  "starting_position": 0,
+  "finish_position": 10,
+  "minutes": 15,
+  "acquisition_base": 150,
+  "acquisition_min": 110,
+  "acquisition_max": 190,
+  "sale_values": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "trim_mm": [
+    63,
+    88
+  ],
+  "bleed_mm": 3,
+  "safe_margin_mm": 3,
+  "dpi": 300,
+  "trim_px": [
+    744,
+    1039
+  ],
+  "bleed_px": [
+    815,
+    1110
+  ],
+  "commercial_rights": "unresolved",
+  "art_status": "sample_style_approved",
+  "review_version": "0.1.2",
+  "sample_layout_version": "v3",
+  "sample_layout_approval": {
+    "date": "2026-12-08",
+    "layout": "v3",
+    "cards": [
+      "R001",
+      "E003"
+    ],
+    "card_name_size": "approved",
+    "sale_position": "approved",
+    "art_crop": "approved",
+    "basis": "使用者於本次對話確認卡名大小、售價位置與圖片裁切目前已無問題。",
+    "other_cards": "not covered"
+  },
+  "confirmed_rule_changes": {
+    "source": "釐清AI Agent需求對話中使用者於 2026-12-07 的明確確認",
+    "items": [
+      "暫停仍刷新紀錄，但刷新不解除暫停",
+      "本回合或整局遊戲結束後不得使用主動技能",
+      "採用使用者售牌原文",
+      "新增合法牌與處理區說明",
+      "不允許「任意棄牌」清空手牌",
+      "合作／交易先出牌再協商，無論成敗均棄置該牌",
+      "只有尚未取得同意的合作／交易牌仍可選出牌行動",
+      "允許多層連鎖轉隊，破產者固定破產當下陣營",
+      "刪除協商時間建議",
+      "玩家不能私自以金錢或回合外交易解除暫停",
+      "勝利成立後不能再出牌使玩家後退"
+    ]
+  }
+}

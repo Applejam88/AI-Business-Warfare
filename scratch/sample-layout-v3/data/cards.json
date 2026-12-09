@@ -1,0 +1,60 @@
+[
+  {
+    "id": "R001",
+    "name": "GPT-4o",
+    "type": "role",
+    "faction": "OpenAI",
+    "copies": 1,
+    "sale": null,
+    "strength": null,
+    "skill_name": "多模態協作",
+    "skill_type": "passive",
+    "timing": "自己的事件卡完成抽牌後，每個自己的回合至多一次",
+    "target": "自己",
+    "cost": 0,
+    "effect": "當你使用 E004、E009 或 E011 完成抽牌與必要棄牌後，從銀行額外獲得 3 點資金。",
+    "resolution": "主要行動抽牌、角色技能抽牌、交換或混洗不觸發；不是投資收入。",
+    "defense": "無",
+    "tags": [
+      "被動",
+      "抽牌",
+      "資金"
+    ],
+    "origin": "model",
+    "sources": [
+      "S01"
+    ],
+    "basis": "多模態與協作主題的遊戲化延伸，不是實測效能。",
+    "art": "深色金屬協調型機器人，青綠單色光帶，三個不同感測模組、原創胸甲、無花結標誌。",
+    "risk": "每回合上限避免抽牌循環重複賺取。",
+    "status": "pending",
+    "card_text": "E004／E009／E011 完成抽牌\n及必要棄牌後，銀行給你 3 點資金。\n每個自己的回合限一次。"
+  },
+  {
+    "id": "E003",
+    "name": "GPU 新世代",
+    "type": "event",
+    "faction": null,
+    "copies": 3,
+    "sale": 8,
+    "strength": 4,
+    "timing": "自己的出牌行動",
+    "target": "自己",
+    "cost": 0,
+    "effect": "競賽跑道前進 1 格。",
+    "resolution": "最高停在第 10 格；到達後立即判勝，不繼續出牌。",
+    "defense": "無",
+    "tags": [
+      "算力",
+      "前進"
+    ],
+    "origin": "inspired",
+    "sources": [
+      "S11"
+    ],
+    "art": "原創機器人啟動無標誌的新型運算機櫃，青白色光沿競賽軌道延展。",
+    "risk": "免費前進牌可能縮短遊戲；與 E008 合計 6 張前進牌。",
+    "status": "pending",
+    "card_text": "自己的跑道前進 1 格。"
+  }
+]
