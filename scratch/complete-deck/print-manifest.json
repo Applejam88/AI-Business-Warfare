@@ -1,0 +1,1799 @@
+{
+  "version": "0.3.2",
+  "designs": 32,
+  "physical_cards": 80,
+  "shared_cards": 72,
+  "roles": 8,
+  "pages": 18,
+  "proof_pages": 4,
+  "trim_mm": [
+    63,
+    88
+  ],
+  "print_scale": "100% actual size",
+  "duplex": "long edge",
+  "sheets": [
+    {
+      "group": "共用牌",
+      "sheet": 1,
+      "ids": [
+        "E001",
+        "E001",
+        "E001",
+        "E002",
+        "E002",
+        "E002",
+        "E003",
+        "E003",
+        "E003"
+      ],
+      "fronts": [
+        {
+          "front_slot": 0,
+          "slot": 0,
+          "id": "E001",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "E001",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 2,
+          "id": "E001",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 3,
+          "id": "E002",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "E002",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 5,
+          "id": "E002",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 6,
+          "id": "E003",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "E003",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 8,
+          "id": "E003",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        }
+      ],
+      "backs": [
+        {
+          "front_slot": 0,
+          "slot": 2,
+          "id": "E001",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "E001",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 0,
+          "id": "E001",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 5,
+          "id": "E002",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "E002",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 3,
+          "id": "E002",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 8,
+          "id": "E003",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "E003",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 6,
+          "id": "E003",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        }
+      ]
+    },
+    {
+      "group": "共用牌",
+      "sheet": 2,
+      "ids": [
+        "E004",
+        "E004",
+        "E004",
+        "E005",
+        "E005",
+        "E005",
+        "E006",
+        "E006",
+        "E006"
+      ],
+      "fronts": [
+        {
+          "front_slot": 0,
+          "slot": 0,
+          "id": "E004",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "E004",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 2,
+          "id": "E004",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 3,
+          "id": "E005",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "E005",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 5,
+          "id": "E005",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 6,
+          "id": "E006",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "E006",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 8,
+          "id": "E006",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        }
+      ],
+      "backs": [
+        {
+          "front_slot": 0,
+          "slot": 2,
+          "id": "E004",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "E004",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 0,
+          "id": "E004",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 5,
+          "id": "E005",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "E005",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 3,
+          "id": "E005",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 8,
+          "id": "E006",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "E006",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 6,
+          "id": "E006",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        }
+      ]
+    },
+    {
+      "group": "共用牌",
+      "sheet": 3,
+      "ids": [
+        "E007",
+        "E007",
+        "E007",
+        "E008",
+        "E008",
+        "E008",
+        "E009",
+        "E009",
+        "E009"
+      ],
+      "fronts": [
+        {
+          "front_slot": 0,
+          "slot": 0,
+          "id": "E007",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "E007",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 2,
+          "id": "E007",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 3,
+          "id": "E008",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "E008",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 5,
+          "id": "E008",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 6,
+          "id": "E009",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "E009",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 8,
+          "id": "E009",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        }
+      ],
+      "backs": [
+        {
+          "front_slot": 0,
+          "slot": 2,
+          "id": "E007",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "E007",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 0,
+          "id": "E007",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 5,
+          "id": "E008",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "E008",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 3,
+          "id": "E008",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 8,
+          "id": "E009",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "E009",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 6,
+          "id": "E009",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        }
+      ]
+    },
+    {
+      "group": "共用牌",
+      "sheet": 4,
+      "ids": [
+        "E010",
+        "E010",
+        "E010",
+        "E011",
+        "E011",
+        "E011",
+        "E012",
+        "E012",
+        "E012"
+      ],
+      "fronts": [
+        {
+          "front_slot": 0,
+          "slot": 0,
+          "id": "E010",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "E010",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 2,
+          "id": "E010",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 3,
+          "id": "E011",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "E011",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 5,
+          "id": "E011",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 6,
+          "id": "E012",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "E012",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 8,
+          "id": "E012",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        }
+      ],
+      "backs": [
+        {
+          "front_slot": 0,
+          "slot": 2,
+          "id": "E010",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "E010",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 0,
+          "id": "E010",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 5,
+          "id": "E011",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "E011",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 3,
+          "id": "E011",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 8,
+          "id": "E012",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "E012",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 6,
+          "id": "E012",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        }
+      ]
+    },
+    {
+      "group": "共用牌",
+      "sheet": 5,
+      "ids": [
+        "A001",
+        "A001",
+        "A001",
+        "A002",
+        "A002",
+        "A002",
+        "A003",
+        "A003",
+        "A003"
+      ],
+      "fronts": [
+        {
+          "front_slot": 0,
+          "slot": 0,
+          "id": "A001",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "A001",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 2,
+          "id": "A001",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 3,
+          "id": "A002",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "A002",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 5,
+          "id": "A002",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 6,
+          "id": "A003",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "A003",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 8,
+          "id": "A003",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        }
+      ],
+      "backs": [
+        {
+          "front_slot": 0,
+          "slot": 2,
+          "id": "A001",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "A001",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 0,
+          "id": "A001",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 5,
+          "id": "A002",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "A002",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 3,
+          "id": "A002",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 8,
+          "id": "A003",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "A003",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 6,
+          "id": "A003",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        }
+      ]
+    },
+    {
+      "group": "共用牌",
+      "sheet": 6,
+      "ids": [
+        "A004",
+        "A004",
+        "A004",
+        "A005",
+        "A005",
+        "A005",
+        "A006",
+        "A006",
+        "A006"
+      ],
+      "fronts": [
+        {
+          "front_slot": 0,
+          "slot": 0,
+          "id": "A004",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "A004",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 2,
+          "id": "A004",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 3,
+          "id": "A005",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "A005",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 5,
+          "id": "A005",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 6,
+          "id": "A006",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "A006",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 8,
+          "id": "A006",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        }
+      ],
+      "backs": [
+        {
+          "front_slot": 0,
+          "slot": 2,
+          "id": "A004",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "A004",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 0,
+          "id": "A004",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 5,
+          "id": "A005",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "A005",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 3,
+          "id": "A005",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 8,
+          "id": "A006",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "A006",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 6,
+          "id": "A006",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        }
+      ]
+    },
+    {
+      "group": "共用牌",
+      "sheet": 7,
+      "ids": [
+        "A007",
+        "A007",
+        "A007",
+        "A008",
+        "A008",
+        "A008",
+        "D001",
+        "D001",
+        "D001"
+      ],
+      "fronts": [
+        {
+          "front_slot": 0,
+          "slot": 0,
+          "id": "A007",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "A007",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 2,
+          "id": "A007",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 3,
+          "id": "A008",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "A008",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 5,
+          "id": "A008",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 6,
+          "id": "D001",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "D001",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 8,
+          "id": "D001",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        }
+      ],
+      "backs": [
+        {
+          "front_slot": 0,
+          "slot": 2,
+          "id": "A007",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "A007",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 0,
+          "id": "A007",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 5,
+          "id": "A008",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "A008",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 3,
+          "id": "A008",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 8,
+          "id": "D001",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "D001",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 6,
+          "id": "D001",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        }
+      ]
+    },
+    {
+      "group": "共用牌",
+      "sheet": 8,
+      "ids": [
+        "D002",
+        "D002",
+        "D002",
+        "D003",
+        "D003",
+        "D003",
+        "D004",
+        "D004",
+        "D004"
+      ],
+      "fronts": [
+        {
+          "front_slot": 0,
+          "slot": 0,
+          "id": "D002",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "D002",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 2,
+          "id": "D002",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 3,
+          "id": "D003",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "D003",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 5,
+          "id": "D003",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 6,
+          "id": "D004",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "D004",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 8,
+          "id": "D004",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        }
+      ],
+      "backs": [
+        {
+          "front_slot": 0,
+          "slot": 2,
+          "id": "D002",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "D002",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 0,
+          "id": "D002",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 5,
+          "id": "D003",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "D003",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 3,
+          "id": "D003",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 8,
+          "id": "D004",
+          "back": "shared",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "D004",
+          "back": "shared",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 8,
+          "slot": 6,
+          "id": "D004",
+          "back": "shared",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        }
+      ]
+    },
+    {
+      "group": "角色牌",
+      "sheet": 1,
+      "ids": [
+        "R001",
+        "R002",
+        "R003",
+        "R004",
+        "R005",
+        "R006",
+        "R007",
+        "R008"
+      ],
+      "fronts": [
+        {
+          "front_slot": 0,
+          "slot": 0,
+          "id": "R001",
+          "back": "role",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "R002",
+          "back": "role",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 2,
+          "id": "R003",
+          "back": "role",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 3,
+          "id": "R004",
+          "back": "role",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "R005",
+          "back": "role",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 5,
+          "id": "R006",
+          "back": "role",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 6,
+          "id": "R007",
+          "back": "role",
+          "xy_mm": [
+            8.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "R008",
+          "back": "role",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        }
+      ],
+      "backs": [
+        {
+          "front_slot": 0,
+          "slot": 2,
+          "id": "R001",
+          "back": "role",
+          "xy_mm": [
+            139.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 1,
+          "slot": 1,
+          "id": "R002",
+          "back": "role",
+          "xy_mm": [
+            73.5,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 2,
+          "slot": 0,
+          "id": "R003",
+          "back": "role",
+          "xy_mm": [
+            8.0,
+            14.0
+          ]
+        },
+        {
+          "front_slot": 3,
+          "slot": 5,
+          "id": "R004",
+          "back": "role",
+          "xy_mm": [
+            139.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 4,
+          "slot": 4,
+          "id": "R005",
+          "back": "role",
+          "xy_mm": [
+            73.5,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 5,
+          "slot": 3,
+          "id": "R006",
+          "back": "role",
+          "xy_mm": [
+            8.0,
+            104.5
+          ]
+        },
+        {
+          "front_slot": 6,
+          "slot": 8,
+          "id": "R007",
+          "back": "role",
+          "xy_mm": [
+            139.0,
+            195.0
+          ]
+        },
+        {
+          "front_slot": 7,
+          "slot": 7,
+          "id": "R008",
+          "back": "role",
+          "xy_mm": [
+            73.5,
+            195.0
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "Exact copy count for all 32 designs",
+    "72 shared + 8 role fronts and matching backs",
+    "Back slots mirrored horizontally, including final blank slot",
+    "18 A4 pages, front/back interleaved",
+    "Every image placed at exactly 63 x 88 mm"
+  ],
+  "pending": [
+    "Physical print alignment",
+    "Human playtest",
+    "Review of new illustrations"
+  ]
+}
