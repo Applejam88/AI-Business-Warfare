@@ -1,0 +1,130 @@
+{
+  "version": "0.3.2",
+  "batch": "batch-05",
+  "cards": [
+    "E011",
+    "E012",
+    "A001",
+    "A002"
+  ],
+  "status": "art_and_summary_review_pending",
+  "trim_mm": [
+    63,
+    88
+  ],
+  "bleed_mm": 3,
+  "safe_mm": 3,
+  "source": {
+    "file": "art/illustrations-atlas.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "sha256": "fa2a5e041bae65e315ea9e3decc470d8982381827de49cbb2d3c618aeaebc6b6",
+    "prompt": "art/prompt.txt",
+    "tool": "image_gen.imagegen"
+  },
+  "layouts": {
+    "E011": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "抽 2 張，再棄 1 張手牌。",
+        "棄牌不給錢。"
+      ],
+      "source_box": [
+        0.0,
+        0.0,
+        627.0,
+        627.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "E012": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "自己的併購價 +20，最高 190。",
+        "已達 190 時不能使用。"
+      ],
+      "source_box": [
+        627.0,
+        0.0,
+        1254.0,
+        627.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "A001": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "指定一名在場敵手，",
+        "使其損失 10 點資金。"
+      ],
+      "source_box": [
+        0.0,
+        627.0,
+        627.0,
+        1254.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "A002": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "指定一名在場敵手，",
+        "使其損失 20 點資金。"
+      ],
+      "source_box": [
+        627.0,
+        627.0,
+        1254.0,
+        1254.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    }
+  },
+  "checks": [
+    "Fronts and bleed PNG sizes correct",
+    "Exact 63 x 88 mm PDF pages",
+    "Complete source panel fitted without cropping or distortion",
+    "All PDF text including descenders within 3 mm safe area",
+    "Card name, secondary label, skill and limit do not overlap",
+    "Two-page A4 front/back trial print"
+  ],
+  "pending": [
+    "User review of new illustrations and summaries",
+    "Human playtest",
+    "Physical printer alignment"
+  ]
+}
