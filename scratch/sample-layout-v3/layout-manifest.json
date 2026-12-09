@@ -1,0 +1,146 @@
+{
+  "layout_version": "sample-layout-v3",
+  "date": "2026-12-08",
+  "card_summaries": {
+    "R001": "E004／E009／E011 完成抽牌\n及必要棄牌後，銀行給你 3 點資金。\n每個自己的回合限一次。",
+    "E003": "自己的跑道前進 1 格。"
+  },
+  "status": "layout_review_pending",
+  "approval": {
+    "art_style": "approved by user in conversation",
+    "layout": "pending",
+    "other_cards": "not covered"
+  },
+  "art_source": {
+    "library_file_id": "libfile_fb2c9b1ebb0c8191833632f3d6fe4128",
+    "sha256": "ec2db2aff186f29c87e9122379377c04cf844bd018ddda79d3a470113845ee15",
+    "pixels": [
+      1064,
+      1478
+    ],
+    "source_boxes": {
+      "R001-front": [
+        2,
+        2,
+        530,
+        737
+      ],
+      "E003-front": [
+        533,
+        2,
+        1062,
+        737
+      ],
+      "role-back": [
+        2,
+        740,
+        530,
+        1476
+      ],
+      "shared-back": [
+        533,
+        740,
+        1062,
+        1476
+      ]
+    },
+    "retrieval": "Downloaded from the approved image viewer"
+  },
+  "cards": [
+    "R001",
+    "E003"
+  ],
+  "trim_mm": [
+    63,
+    88
+  ],
+  "bleed_mm": 3,
+  "safe_mm": 3,
+  "png_trim_px": [
+    744,
+    1039
+  ],
+  "png_bleed_px": [
+    815,
+    1110
+  ],
+  "png_dpi": 300,
+  "source_detail": "Each source panel is about 528 x 736 px; output is resampled for layout, not new native 300 dpi art.",
+  "composition": {
+    "reference": "Original v1 visible artwork rectangle",
+    "method": "uniform contain; no additional crop",
+    "art_region_mm": [
+      1.6,
+      10.2,
+      59.8,
+      58.4
+    ],
+    "source_viewports": {
+      "R001-front": [
+        2.0,
+        2.0,
+        530.0,
+        540.5953177257526
+      ],
+      "E003-front": [
+        533.0,
+        99.69230769230768,
+        1062.0,
+        639.3076923076924
+      ]
+    }
+  },
+  "front_layout": {
+    "category_baseline_mm": 7.3,
+    "id_baseline_mm": 7.3,
+    "title_baseline_mm": 73.4,
+    "secondary_baseline_mm": 73.4,
+    "effect_header_baseline_mm": 77.5,
+    "effect_baselines_mm": [
+      81.1,
+      84.6
+    ],
+    "safe_text_min_mm": 3
+  },
+  "type_pt": {
+    "category": 8.5,
+    "id": 8.5,
+    "role_name": 13,
+    "event_name": 13,
+    "effect": 8.5,
+    "skill_header": 7.8,
+    "turn_limit": 7,
+    "faction": 8.5,
+    "sale_label": 8.5,
+    "sale_value": 12
+  },
+  "backs": {
+    "role": "teal geometric motif",
+    "shared": "gold geometric motif"
+  },
+  "printing": {
+    "paper": "A4 portrait",
+    "scale": "100% actual size",
+    "duplex": "long edge",
+    "front_positions_mm": [
+      [
+        34.5,
+        58
+      ],
+      [
+        112.5,
+        58
+      ]
+    ],
+    "back_order": [
+      "shared-back",
+      "role-back"
+    ],
+    "calibration_mm": 50
+  },
+  "bleed_note": "Dark background extends 3 mm outside exact trim; no extra scene detail is generated.",
+  "font": {
+    "family": "Microsoft JhengHei",
+    "source": "Windows local TTC; embedded subset in PDF; no font file distributed"
+  }
+}
