@@ -1,0 +1,130 @@
+{
+  "version": "0.2.0",
+  "batch": "batch-01",
+  "cards": [
+    "R002",
+    "R003",
+    "R006",
+    "R007"
+  ],
+  "status": "art_and_summary_review_pending",
+  "trim_mm": [
+    63,
+    88
+  ],
+  "bleed_mm": 3,
+  "safe_mm": 3,
+  "source": {
+    "file": "art/roles-atlas.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "sha256": "940712617d374cabefee7e84efceb11521752eb8eda4e414f65a0c221e362751",
+    "prompt": "art/prompt.txt",
+    "tool": "image_gen.imagegen"
+  },
+  "layouts": {
+    "R002": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "E001／E002 打出後仍有至少 9 張牌，",
+        "該筆基礎投資收入變為 2 倍。"
+      ],
+      "source_box": [
+        0.0,
+        0.0,
+        627.0,
+        627.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "R003": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "付 8 資金，看牌庫頂 3 張，",
+        "選 1 張入手，其餘自排放牌庫底。"
+      ],
+      "source_box": [
+        627.0,
+        0.0,
+        1254.0,
+        627.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "R006": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "付 8 資金，抽 2 張牌，",
+        "再將 1 張手牌放到牌庫底。"
+      ],
+      "source_box": [
+        0.0,
+        627.0,
+        627.0,
+        1254.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "R007": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "免費前進主要行動後，",
+        "手牌至少 8 張：銀行給你 3 點資金。"
+      ],
+      "source_box": [
+        627.0,
+        627.0,
+        1254.0,
+        1254.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    }
+  },
+  "checks": [
+    "Four fronts and bleed PNG sizes correct",
+    "Exact 63 x 88 mm PDF pages",
+    "Complete source panel fitted without cropping or distortion",
+    "All PDF text including descenders within 3 mm safe area",
+    "Card name, faction, skill and limit do not overlap",
+    "Two-page A4 front/back trial print"
+  ],
+  "pending": [
+    "User review of new illustrations and summaries",
+    "Human playtest",
+    "Physical printer alignment"
+  ]
+}
