@@ -1,0 +1,133 @@
+{
+  "version": "0.2.0",
+  "batch": "batch-04",
+  "cards": [
+    "E006",
+    "E007",
+    "E009",
+    "E010"
+  ],
+  "status": "art_and_summary_review_pending",
+  "trim_mm": [
+    63,
+    88
+  ],
+  "bleed_mm": 3,
+  "safe_mm": 3,
+  "source": {
+    "file": "art/illustrations-atlas.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "sha256": "f8c1030a0f368ddde5bb329063bc66fe72cffb9b083bb656d00b23ebfb37050f",
+    "prompt": "art/prompt.txt",
+    "tool": "image_gen.imagegen"
+  },
+  "layouts": {
+    "E006": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "先出牌協商；雙方同意後，",
+        "交換其餘全部手牌。",
+        "無論成敗，此牌均棄置。"
+      ],
+      "source_box": [
+        0.0,
+        0.0,
+        627.0,
+        627.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        3.900000000000001,
+        10.2,
+        55.199999999999996,
+        55.199999999999996
+      ]
+    },
+    "E007": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "出牌協商，以 1～20 資金交易 1 張牌。",
+        "雙方同意才成交，付款後至少留 1。",
+        "無論成敗，此牌均棄置。"
+      ],
+      "source_box": [
+        627.0,
+        0.0,
+        1254.0,
+        627.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        3.900000000000001,
+        10.2,
+        55.199999999999996,
+        55.199999999999996
+      ]
+    },
+    "E009": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "付 5 資金，抽 3 張牌。",
+        "付款後至少保留 1 點資金。"
+      ],
+      "source_box": [
+        0.0,
+        627.0,
+        627.0,
+        1254.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        2.2999999999999994,
+        10.2,
+        58.4,
+        58.4
+      ]
+    },
+    "E010": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "所有在場玩家手牌混洗後均分，",
+        "由出牌者起順時針逐張發回。",
+        "此牌不加入混洗。"
+      ],
+      "source_box": [
+        627.0,
+        627.0,
+        1254.0,
+        1254.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        3.900000000000001,
+        10.2,
+        55.199999999999996,
+        55.199999999999996
+      ]
+    }
+  },
+  "checks": [
+    "Fronts and bleed PNG sizes correct",
+    "Exact 63 x 88 mm PDF pages",
+    "Complete source panel fitted without cropping or distortion",
+    "All PDF text including descenders within 3 mm safe area",
+    "Card name, secondary label, skill and limit do not overlap",
+    "Two-page A4 front/back trial print"
+  ],
+  "pending": [
+    "User review of new illustrations and summaries",
+    "Human playtest",
+    "Physical printer alignment"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "batch": "batch-04",
+  "cards": [
+    "E006",
+    "E007",
+    "E009",
+    "E010"
+  ],
+  "pixels": [
+    1254,
+    1254
+  ],
+  "sha256": "f8c1030a0f368ddde5bb329063bc66fe72cffb9b083bb656d00b23ebfb37050f",
+  "source_tool": "image_gen.imagegen",
+  "art_status": "review_pending",
+  "columns": 2,
+  "rows": 2
+}
