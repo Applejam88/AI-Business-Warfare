@@ -1,0 +1,86 @@
+{
+  "version": "0.3.2",
+  "batch": "batch-08",
+  "cards": [
+    "D003",
+    "D004"
+  ],
+  "status": "art_and_summary_review_pending",
+  "trim_mm": [
+    63,
+    88
+  ],
+  "bleed_mm": 3,
+  "safe_mm": 3,
+  "source": {
+    "file": "art/illustrations-atlas.png",
+    "pixels": [
+      1774,
+      887
+    ],
+    "sha256": "86ec59935516f9204ef6027556f9a119a95873ba79c61fc4cb5cbc0ab5c9a49f",
+    "prompt": "art/prompt.txt",
+    "tool": "image_gen.imagegen"
+  },
+  "layouts": {
+    "D003": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "自己被宣告併購、尚未扣款時，",
+        "阻止併購；對方主要行動用掉。",
+        "僅能自保，不擋估值施壓。"
+      ],
+      "source_box": [
+        0.0,
+        0.0,
+        887.0,
+        887.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        3.900000000000001,
+        10.2,
+        55.199999999999996,
+        55.199999999999996
+      ]
+    },
+    "D004": {
+      "name_size_pt": 13,
+      "body_size_pt": 8.5,
+      "limit_size_pt": 7,
+      "body_lines": [
+        "自己或在場隊友受攻擊結算前，",
+        "付銀行 5 資金，取消該攻擊全部效果。",
+        "付款後至少留 1；只擋攻擊卡。"
+      ],
+      "source_box": [
+        887.0,
+        0.0,
+        1774.0,
+        887.0
+      ],
+      "fit": "contain, uniform scale, full panel retained",
+      "art_mm": [
+        3.900000000000001,
+        10.2,
+        55.199999999999996,
+        55.199999999999996
+      ]
+    }
+  },
+  "checks": [
+    "Fronts and bleed PNG sizes correct",
+    "Exact 63 x 88 mm PDF pages",
+    "Complete source panel fitted without cropping or distortion",
+    "All PDF text including descenders within 3 mm safe area",
+    "Card name, secondary label, skill and limit do not overlap",
+    "Two-page A4 front/back trial print"
+  ],
+  "pending": [
+    "User review of new illustrations and summaries",
+    "Human playtest",
+    "Physical printer alignment"
+  ]
+}
